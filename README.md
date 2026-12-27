@@ -113,11 +113,11 @@ const developer = {
 
 ## 🐍 // MATRIX_GRID (Contribution Snake)
 
-<div align="center">
+<!-- <div align="center">
 
   <img src="https://raw.githubusercontent.com/chayan-exe/chayan-exe/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" width="100%" />
 
-</div>
+</div> -->
 
 ---
 
