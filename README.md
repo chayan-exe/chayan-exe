@@ -143,9 +143,9 @@ const developer = {
 
 ## 🐍 GitHub Contribution Snake
 
-  <img
+  <!-- <img
     src="https://raw.githubusercontent.com/chayan-exe/chayan-exe/output/github-snake.svg"
     alt="GitHub Snake"
-  />
+  /> -->
 
 >chayan-exe
